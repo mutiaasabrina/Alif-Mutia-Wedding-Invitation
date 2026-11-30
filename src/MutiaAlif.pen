@@ -1,0 +1,2344 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "p49L7M",
+          "x": 0,
+          "y": 0,
+          "name": "Undangan Mutia & Alif",
+          "clip": true,
+          "width": 1440,
+          "fill": "#F5F0F7",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ObCGl",
+              "name": "Cover Taman Senja",
+              "width": "fill_container",
+              "height": 820,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "MutiaAlif-assets/wonderland-garden-wide.png",
+                "mode": "cover"
+              },
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 48,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rKJO9",
+                  "x": 583.5,
+                  "y": 269.5,
+                  "name": "Kicker Cover",
+                  "enabled": false,
+                  "fill": "#FFF4D8",
+                  "content": "KISAH KECIL, CINTA YANG BESAR",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "UI8hz",
+                  "x": 539.5,
+                  "y": 305.5,
+                  "name": "Nama Cover",
+                  "enabled": false,
+                  "fill": "#FFF9EC",
+                  "content": "Mutia & Alif",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 76,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "vEzYB",
+                  "x": 564,
+                  "y": 417.5,
+                  "name": "Tagline Cover",
+                  "enabled": false,
+                  "fill": "#F7EDE8",
+                  "content": "A whimsical beginning to our forever",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "PH0Ys",
+                  "x": 601.5,
+                  "y": 459.5,
+                  "name": "Tanggal Cover",
+                  "enabled": false,
+                  "fill": "#F8DFA5",
+                  "content": "18 APRIL 2027  ·  BANDUNG",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "frame",
+                  "id": "Z4WXk",
+                  "x": 614,
+                  "y": 496.5,
+                  "name": "Pintu Buka Undangan",
+                  "enabled": false,
+                  "fill": "#8D6B56",
+                  "cornerRadius": [
+                    42,
+                    42,
+                    8,
+                    8
+                  ],
+                  "stroke": "#F5D98B",
+                  "strokeWidth": 2,
+                  "layout": "vertical",
+                  "gap": 5,
+                  "padding": [
+                    18,
+                    28
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aXOls",
+                      "name": "Label Pintu",
+                      "fill": "#FFF8E8",
+                      "content": "✦  Buka Undangan  ✦",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UgOZW",
+                  "layoutPosition": "absolute",
+                  "x": 1000,
+                  "y": 540,
+                  "name": "Aset Merpati Pembawa Undangan",
+                  "width": 300,
+                  "height": 200,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "MutiaAlif-assets/dove-invitation.png",
+                    "mode": "contain"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "I638v",
+                      "x": 190,
+                      "y": 107,
+                      "name": "Surat · You Are Invited",
+                      "fill": "#76596A",
+                      "textGrowth": "fixed-width",
+                      "width": 100,
+                      "content": "You are invited",
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 9,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q3OwPf",
+                      "x": 190,
+                      "y": 126,
+                      "name": "Surat · Nama Tamu",
+                      "fill": "#665367",
+                      "textGrowth": "fixed-width",
+                      "width": 100,
+                      "content": "[Nama Tamu]",
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tL9u3",
+                      "x": 190,
+                      "y": 96,
+                      "name": "Surat · Open the Letter",
+                      "fill": "#687A68",
+                      "textGrowth": "fixed-width",
+                      "width": 100,
+                      "content": "Open the Letter",
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 8,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B03DO",
+              "name": "Sambutan",
+              "width": "fill_container",
+              "height": 580,
+              "fill": "#F8F3EB",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                68,
+                120
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "bABXY",
+                  "name": "Label Sambutan",
+                  "fill": "#71816E",
+                  "content": "✧  DENGAN PENUH SUKACITA  ✧",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "w9ibdJ",
+                  "name": "Kutipan",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": 1040,
+                  "content": "“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 22,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "t3bvtV",
+                  "name": "Rujukan Ayat Ar-Rum",
+                  "fill": "#9A7181",
+                  "content": "QS. Ar-Rum: 21",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "Oa5c4",
+                  "name": "Nama Sambutan",
+                  "fill": "#9A7181",
+                  "content": "Mutia & Alif",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 40,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "UgXt3",
+                  "name": "Narasi Sambutan",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": 580,
+                  "content": "Mutia, putri dari Bapak [Nama Ayah] & Ibu [Nama Ibu], dan Alif, putra dari Bapak [Nama Ayah] & Ibu [Nama Ibu].",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "dECpq",
+                  "name": "Jam Saku Countdown",
+                  "fill": "#E8E3EA",
+                  "cornerRadius": 120,
+                  "stroke": "#C8AF7A",
+                  "strokeWidth": 1,
+                  "gap": 18,
+                  "padding": 22,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XOnWW",
+                      "name": "Unit HARI",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "akjE9",
+                          "name": "Angka HARI",
+                          "fill": "#39485A",
+                          "content": "138",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 30,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aTWaI",
+                          "name": "Label HARI",
+                          "fill": "#788079",
+                          "content": "HARI",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zAS9R",
+                      "name": "Unit JAM",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y09Bh8",
+                          "name": "Angka JAM",
+                          "fill": "#39485A",
+                          "content": "06",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 30,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "o6nZF",
+                          "name": "Label JAM",
+                          "fill": "#788079",
+                          "content": "JAM",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f0V1f",
+                      "name": "Unit MENIT",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rXY6n",
+                          "name": "Angka MENIT",
+                          "fill": "#39485A",
+                          "content": "24",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 30,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wW0Bs",
+                          "name": "Label MENIT",
+                          "fill": "#788079",
+                          "content": "MENIT",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oErT6",
+                      "name": "Unit DETIK",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WtLMn",
+                          "name": "Angka DETIK",
+                          "fill": "#39485A",
+                          "content": "18",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 30,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "s677R",
+                          "name": "Label DETIK",
+                          "fill": "#788079",
+                          "content": "DETIK",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JYEKM",
+                  "layoutPosition": "absolute",
+                  "x": 1080,
+                  "y": 340,
+                  "name": "Ornamen Kelinci Jam Saku",
+                  "width": 300,
+                  "height": 220,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "MutiaAlif-assets/rabbit-pocketwatch.png",
+                    "mode": "contain"
+                  },
+                  "layout": "none"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "e799t",
+              "name": "Cerita Pasangan",
+              "width": "fill_container",
+              "height": 660,
+              "fill": "#DCE5E5",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                64,
+                100
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BifsC",
+                  "name": "Judul Cerita",
+                  "fill": "#344253",
+                  "content": "Kisah Kami",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 42,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "HaQ6S",
+                  "name": "Intro Cerita",
+                  "fill": "#596971",
+                  "content": "Beberapa momen yang membawa kami ke hari ini.",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "q16Kaf",
+                  "name": "Jalan Setapak Cerita",
+                  "gap": 22,
+                  "padding": [
+                    24,
+                    18
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tL07j",
+                      "name": "Momen Pertama bertemu",
+                      "width": 320,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 18,
+                      "stroke": "#C8AF7A",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YqIrS",
+                          "name": "Ikon Pertama bertemu",
+                          "fill": "#405060",
+                          "content": "🦋",
+                          "fontFamily": "Inter",
+                          "fontSize": 34,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "l4JXqK",
+                          "name": "Nama Pertama bertemu",
+                          "fill": "#9A7181",
+                          "content": "Pertama bertemu",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 27,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "syax3",
+                          "name": "Deskripsi Pertama bertemu",
+                          "fill": "#53606B",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "2021 · Sebuah sapaan sederhana di sore yang teduh.",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JlVZt",
+                      "name": "Momen Mulai bersemi",
+                      "width": 320,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 18,
+                      "stroke": "#C8AF7A",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m1aBNK",
+                          "name": "Ikon Mulai bersemi",
+                          "fill": "#405060",
+                          "content": "🌼",
+                          "fontFamily": "Inter",
+                          "fontSize": 34,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dv7uQ",
+                          "name": "Nama Mulai bersemi",
+                          "fill": "#9A7181",
+                          "content": "Mulai bersemi",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 27,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CQDQH",
+                          "name": "Deskripsi Mulai bersemi",
+                          "fill": "#53606B",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "2023 · Hari-hari biasa berubah jadi cerita favorit.",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xgpgA",
+                      "name": "Momen Satu janji",
+                      "width": 320,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 18,
+                      "stroke": "#C8AF7A",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "I9h4dB",
+                          "name": "Ikon Satu janji",
+                          "fill": "#405060",
+                          "content": "💍",
+                          "fontFamily": "Inter",
+                          "fontSize": 34,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "CRr10",
+                          "name": "Nama Satu janji",
+                          "fill": "#9A7181",
+                          "content": "Satu janji",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 27,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GpptM",
+                          "name": "Deskripsi Satu janji",
+                          "fill": "#53606B",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "2026 · Di bawah langit senja, kami memilih pulang bersama.",
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wtZgc",
+              "name": "Detail Acara",
+              "width": "fill_container",
+              "height": 650,
+              "fill": "#F7E8E4",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                60,
+                100
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u8pRE",
+                  "name": "Judul Acara",
+                  "fill": "#344253",
+                  "content": "Hari yang kami nantikan",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 42,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rhf1F",
+                  "name": "Lokasi Acara",
+                  "fill": "#71816E",
+                  "content": "TAMAN SENJA  ·  BANDUNG",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "frame",
+                  "id": "s7mqHW",
+                  "name": "Kartu Jadwal",
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mn8aq",
+                      "name": "Undangan Akad",
+                      "width": 300,
+                      "fill": "#FFF9F1",
+                      "cornerRadius": 18,
+                      "stroke": "#D7C49C",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": [
+                        28,
+                        46
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kGcvU",
+                          "name": "Ikon Akad",
+                          "fill": "#B89459",
+                          "content": "☀",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 36,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "waX1O",
+                          "name": "Nama Akad",
+                          "fill": "#39485A",
+                          "content": "Akad",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 31,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jjPS6",
+                          "name": "Waktu Akad",
+                          "fill": "#8B6375",
+                          "content": "08.00 WIB",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cSeKC",
+                          "name": "Tanggal Akad",
+                          "fill": "#53606B",
+                          "content": "Minggu, 18 April 2027",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iTZj7",
+                      "name": "Undangan Resepsi",
+                      "width": 300,
+                      "fill": "#FFF9F1",
+                      "cornerRadius": 18,
+                      "stroke": "#D7C49C",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": [
+                        28,
+                        46
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HK5pF",
+                          "name": "Ikon Resepsi",
+                          "fill": "#B89459",
+                          "content": "✦",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 36,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KFyaa",
+                          "name": "Nama Resepsi",
+                          "fill": "#39485A",
+                          "content": "Resepsi",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 31,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "p2DrKD",
+                          "name": "Waktu Resepsi",
+                          "fill": "#8B6375",
+                          "content": "11.00 WIB",
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "wxFsR",
+                          "name": "Tanggal Resepsi",
+                          "fill": "#53606B",
+                          "content": "Minggu, 18 April 2027",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P4vx5D",
+                  "name": "Tombol Peta",
+                  "fill": "#687A68",
+                  "cornerRadius": 30,
+                  "padding": [
+                    14,
+                    26
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fXn5h",
+                      "name": "Label Peta",
+                      "fill": "#FFFFFF",
+                      "content": "⌖  Lihat Peta",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xU3vO",
+              "name": "Galeri",
+              "width": "fill_container",
+              "height": 650,
+              "fill": "#E9EAF1",
+              "layout": "vertical",
+              "gap": 22,
+              "padding": [
+                56,
+                100
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "l2PYHW",
+                  "name": "Judul Galeri",
+                  "fill": "#344253",
+                  "content": "Our Gallery",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 42,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "eCuIR",
+                  "name": "Subjudul Galeri",
+                  "fill": "#65707C",
+                  "content": "Sedikit cuplikan dari cerita kami.",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "hiTTV",
+                  "name": "Album Cerita",
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LWF38",
+                      "name": "Foto Album 1",
+                      "width": 280,
+                      "height": 340,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "MutiaAlif-assets/generated-6.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 6,
+                      "stroke": "#FFFDF6",
+                      "strokeWidth": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TQt0h",
+                          "name": "Caption Foto 1",
+                          "fill": "#FFF9F1",
+                          "content": "♡",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 42,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g9V2G",
+                      "name": "Foto Album 2",
+                      "width": 280,
+                      "height": 340,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "MutiaAlif-assets/generated-10.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 6,
+                      "stroke": "#FFFDF6",
+                      "strokeWidth": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RxiOv",
+                          "name": "Caption Foto 2",
+                          "fill": "#FFF9F1",
+                          "content": "✧",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 42,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fTWdb",
+                      "name": "Foto Album 3",
+                      "width": 280,
+                      "height": 340,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "MutiaAlif-assets/generated-7.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 6,
+                      "stroke": "#FFFDF6",
+                      "strokeWidth": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QBCDM",
+                          "name": "Caption Foto 3",
+                          "fill": "#FFF9F1",
+                          "content": "❀",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 42,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Qoyjy",
+              "name": "RSVP",
+              "width": "fill_container",
+              "height": 680,
+              "fill": "#DDE6DE",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                58,
+                100
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "cSuEb",
+                  "name": "Judul RSVP",
+                  "fill": "#344253",
+                  "content": "Kirim kabar ke taman kami",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 42,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "V0Gf5Q",
+                  "name": "Intro RSVP",
+                  "fill": "#53606B",
+                  "content": "Mohon konfirmasi kehadiran sebelum 1 April 2027.",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "z3Kaj",
+                  "name": "Kartu Pos RSVP",
+                  "width": 540,
+                  "fill": "#FFFDF7",
+                  "cornerRadius": 16,
+                  "stroke": "#C8AF7A",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 13,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xWKPi",
+                      "name": "Kolom Nama",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C17En",
+                          "name": "Label Nama",
+                          "fill": "#47565B",
+                          "content": "Nama",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K3VwAU",
+                          "name": "Input Nama",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F7F5EF",
+                          "cornerRadius": 7,
+                          "stroke": "#D6D8D0",
+                          "strokeWidth": 1,
+                          "padding": [
+                            12,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "a0HNUd",
+                              "name": "Placeholder Nama",
+                              "fill": "#7A8381",
+                              "content": "Nama lengkap",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I9ACmh",
+                      "name": "Kolom Jumlah tamu",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "HBxAn",
+                          "name": "Label Jumlah tamu",
+                          "fill": "#47565B",
+                          "content": "Jumlah tamu",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "maKDr",
+                          "name": "Input Jumlah tamu",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F7F5EF",
+                          "cornerRadius": 7,
+                          "stroke": "#D6D8D0",
+                          "strokeWidth": 1,
+                          "padding": [
+                            12,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mCRRm",
+                              "name": "Placeholder Jumlah tamu",
+                              "fill": "#7A8381",
+                              "content": "Pilih jumlah tamu",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L6R1G",
+                      "name": "Kolom Konfirmasi kehadiran",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "U7tBF7",
+                          "name": "Label Konfirmasi kehadiran",
+                          "fill": "#47565B",
+                          "content": "Konfirmasi kehadiran",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MuNGW",
+                          "name": "Input Konfirmasi kehadiran",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F7F5EF",
+                          "cornerRadius": 7,
+                          "stroke": "#D6D8D0",
+                          "strokeWidth": 1,
+                          "padding": [
+                            12,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bi0oO",
+                              "name": "Placeholder Konfirmasi kehadiran",
+                              "fill": "#7A8381",
+                              "content": "Hadir / Belum dapat hadir",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OSKFB",
+                      "name": "Kolom Ucapan & doa",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "efpFw",
+                          "name": "Label Ucapan & doa",
+                          "fill": "#47565B",
+                          "content": "Ucapan & doa",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z4g0Jd",
+                          "name": "Input Ucapan & doa",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "#F7F5EF",
+                          "cornerRadius": 7,
+                          "stroke": "#D6D8D0",
+                          "strokeWidth": 1,
+                          "padding": [
+                            12,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "edMQx",
+                              "name": "Placeholder Ucapan & doa",
+                              "fill": "#7A8381",
+                              "content": "Tuliskan pesan untuk kami…",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o19MRA",
+              "name": "Tanda Kasih",
+              "width": "fill_container",
+              "height": 500,
+              "fill": "#F6F0E7",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                56,
+                100
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "edaMh",
+                  "name": "Judul Kasih",
+                  "fill": "#344253",
+                  "content": "Tanda kasih",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 42,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "e4AfU",
+                  "name": "Pesan Kasih",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": 520,
+                  "content": "Doa dan kehadiran Anda adalah hadiah terindah. Jika berkenan berbagi tanda kasih:",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "v7yye",
+                  "name": "Kartu Rekening",
+                  "fill": "#FFFDF8",
+                  "cornerRadius": 16,
+                  "stroke": "#D6C49F",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": [
+                    24,
+                    48
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vbQcx",
+                      "name": "Bank",
+                      "fill": "#71816E",
+                      "content": "✧  BCA  ✧",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "R4liE",
+                      "name": "Nomor Rekening",
+                      "fill": "#39485A",
+                      "content": "123 456 7890",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 30,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hPuKw",
+                      "name": "Pemilik Rekening",
+                      "fill": "#65707C",
+                      "content": "a.n. Mutia Ayu",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KlVfm",
+                      "name": "Tombol Salin Nomor",
+                      "fill": "#8B6375",
+                      "cornerRadius": 24,
+                      "padding": [
+                        11,
+                        18
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "R1y4N",
+                          "name": "Label Salin Nomor",
+                          "fill": "#FFFFFF",
+                          "content": "▢  Salin nomor",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TnQUx",
+              "name": "Penutup",
+              "width": "fill_container",
+              "height": 760,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "MutiaAlif-assets/generated-8.png",
+                "mode": "cover"
+              },
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                64,
+                100
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Ue3HC",
+                  "name": "Ornamen Penutup",
+                  "fill": "#F5D98B",
+                  "content": "✦  ☾  ✧",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 38,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "U8MFRq",
+                  "name": "Judul Penutup",
+                  "fill": "#FFF6E8",
+                  "textGrowth": "fixed-width",
+                  "width": 720,
+                  "content": "Terima kasih telah menjadi bagian dari kisah kami",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 36,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "z3wyS",
+                  "name": "Pasangan Penutup",
+                  "fill": "#F0C9D4",
+                  "content": "Mutia & Alif",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 54,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "IHNOn",
+                  "name": "Tanggal Penutup",
+                  "fill": "#E5D7C1",
+                  "content": "18 · 04 · 2027",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ig3dy",
+          "x": 1540,
+          "y": 0,
+          "name": "Mobile · Undangan Mutia & Alif",
+          "clip": true,
+          "width": 390,
+          "fill": "#F5F0F7",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DGFZp",
+              "name": "Mobile Cover",
+              "width": "fill_container",
+              "height": 680,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "MutiaAlif-assets/wonderland-garden-mobile.png",
+                "mode": "cover"
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uobUO",
+                  "x": 105,
+                  "y": 264,
+                  "name": "Mobile Kicker",
+                  "enabled": false,
+                  "fill": "#475970ff",
+                  "content": "KISAH KECIL, CINTA YANG BESAR",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "D7LW7",
+                  "x": 81,
+                  "y": 293,
+                  "name": "Mobile Nama",
+                  "enabled": false,
+                  "fill": "#475970ff",
+                  "content": "Mutia & Alif",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 48,
+                  "fontWeight": "normal",
+                  "fontStyle": "italic"
+                },
+                {
+                  "type": "text",
+                  "id": "VvJ5P",
+                  "x": 65,
+                  "y": 367,
+                  "name": "Mobile Tagline",
+                  "enabled": false,
+                  "fill": "#475970ff",
+                  "content": "A whimsical beginning to our forever",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Kfc4g",
+                  "x": 118.5,
+                  "y": 401,
+                  "name": "Mobile Tanggal",
+                  "enabled": false,
+                  "fill": "#475970ff",
+                  "content": "18 APRIL 2027 · BANDUNG",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "cqADU",
+                  "layoutPosition": "absolute",
+                  "x": 220,
+                  "y": 485,
+                  "name": "Merpati Mobile",
+                  "width": 155,
+                  "height": 110,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "MutiaAlif-assets/dove-invitation.png",
+                    "mode": "contain"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "k7QkK",
+                      "x": 96,
+                      "y": 5,
+                      "name": "Mobile Surat · You Are Invited",
+                      "fill": "#76596A",
+                      "textGrowth": "fixed-width",
+                      "width": 54,
+                      "content": "You are invited",
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 5.5,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wkwYd",
+                      "x": 96,
+                      "y": 16,
+                      "name": "Mobile Surat · Nama Tamu",
+                      "fill": "#665367",
+                      "textGrowth": "fixed-width",
+                      "width": 54,
+                      "content": "[Nama Tamu]",
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 6.5,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OBtgJ",
+                      "x": 96,
+                      "y": 27,
+                      "name": "Mobile Surat · Open the Letter",
+                      "fill": "#687A68",
+                      "textGrowth": "fixed-width",
+                      "width": 54,
+                      "content": "Open the Letter",
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 5.5,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZUptn",
+              "name": "Mobile Sambutan",
+              "width": "fill_container",
+              "height": 460,
+              "fill": "#F8F3EB",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ttkjg",
+                  "name": "Mobile Quote",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "U9XJv",
+                  "name": "Mobile Pasangan",
+                  "fill": "#9A7181",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Mutia & Alif",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "L4CYFl",
+                  "name": "Mobile Keterangan Orang Tua",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Mutia, putri dari Bapak [Nama Ayah] & Ibu [Nama Ibu], dan Alif, putra dari Bapak [Nama Ayah] & Ibu [Nama Ibu].",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Z4cpjr",
+                  "name": "Mobile Countdown",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "138 HARI    ·    06 JAM    ·    24 MENIT",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jfaCK",
+              "name": "Mobile Cerita Pasangan",
+              "width": "fill_container",
+              "height": 580,
+              "fill": "#DCE5E5",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RVyUf",
+                  "name": "Mobile Story Title",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Kisah Kami",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "XHzqA",
+                  "name": "Mobile 🦋  Pertama bertemu",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "🦋  Pertama bertemu\n2021 · Sebuah sapaan di sore teduh.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "l2cWeO",
+                  "name": "Mobile 🌼  Mulai bersemi",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "🌼  Mulai bersemi\n2023 · Hari biasa jadi cerita favorit.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "M3U1Z",
+                  "name": "Mobile 💍  Satu janji",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "💍  Satu janji\n2026 · Kami memilih pulang bersama.",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NJpyi",
+              "name": "Mobile Detail Acara",
+              "width": "fill_container",
+              "height": 560,
+              "fill": "#F7E8E4",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "da0zY",
+                  "name": "Mobile Event Heading",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Hari yang kami nantikan",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "xnDiM",
+                  "name": "Mobile ☀  AKAD",
+                  "width": "fill_container",
+                  "fill": "#FFF9F1",
+                  "cornerRadius": 14,
+                  "stroke": "#D7C49C",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JI8by",
+                      "name": "Waktu ☀  AKAD",
+                      "fill": "#39485A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "☀  AKAD  ·  08.00 WIB",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gAOnE",
+                      "name": "Tanggal ☀  AKAD",
+                      "fill": "#53606B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "18 April 2027 · Taman Senja, Bandung",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UjxYn",
+                  "name": "Mobile ✦  RESEPSI",
+                  "width": "fill_container",
+                  "fill": "#FFF9F1",
+                  "cornerRadius": 14,
+                  "stroke": "#D7C49C",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": 14,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KzH9y",
+                      "name": "Waktu ✦  RESEPSI",
+                      "fill": "#39485A",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "✦  RESEPSI  ·  11.00 WIB",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SxrEI",
+                      "name": "Tanggal ✦  RESEPSI",
+                      "fill": "#53606B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "18 April 2027 · Taman Senja, Bandung",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g5qiPn",
+              "name": "Mobile Galeri",
+              "width": "fill_container",
+              "height": 470,
+              "fill": "#E9EAF1",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QNp2c",
+                  "name": "Mobile Gallery Heading",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Our Gallery",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "AK2ge",
+                  "name": "Mobile Album",
+                  "gap": 8,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vpojj",
+                      "name": "Mobile Foto 1",
+                      "width": 96,
+                      "height": 170,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "MutiaAlif-assets/generated-6.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 5,
+                      "stroke": "#FFFDF6",
+                      "strokeWidth": 6
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Ys3aq",
+                      "name": "Mobile Foto 2",
+                      "width": 96,
+                      "height": 170,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "MutiaAlif-assets/generated-10.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 5,
+                      "stroke": "#FFFDF6",
+                      "strokeWidth": 6
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i8lI3b",
+                      "name": "Mobile Foto 3",
+                      "width": 96,
+                      "height": 170,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "MutiaAlif-assets/generated-7.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 5,
+                      "stroke": "#FFFDF6",
+                      "strokeWidth": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i03siF",
+              "name": "Mobile RSVP",
+              "width": "fill_container",
+              "height": 640,
+              "fill": "#DDE6DE",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eofh0",
+                  "name": "Mobile RSVP Heading",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Kirim kabar ke taman kami",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 30,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Pr1Q1",
+                  "name": "Mobile RSVP intro",
+                  "fill": "#53606B",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Konfirmasi sebelum 1 April 2027",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "KyXK1",
+                  "name": "Mobile Kartu Pos",
+                  "width": "fill_container",
+                  "fill": "#FFFDF7",
+                  "cornerRadius": 14,
+                  "stroke": "#C8AF7A",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 11,
+                  "padding": 18,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o46aR",
+                      "name": "Mobile label Nama lengkap",
+                      "fill": "#47565B",
+                      "content": "Nama lengkap",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WhkNl",
+                      "name": "Mobile isian Nama lengkap",
+                      "width": "fill_container",
+                      "height": 42,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 7,
+                      "stroke": "#D6D8D0",
+                      "strokeWidth": 1,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "alignItems": "center"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GkQeg",
+                      "name": "Mobile label Jumlah tamu",
+                      "fill": "#47565B",
+                      "content": "Jumlah tamu",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KKyRS",
+                      "name": "Mobile isian Jumlah tamu",
+                      "width": "fill_container",
+                      "height": 42,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 7,
+                      "stroke": "#D6D8D0",
+                      "strokeWidth": 1,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "alignItems": "center"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EyVaj",
+                      "name": "Mobile label Konfirmasi kehadiran",
+                      "fill": "#47565B",
+                      "content": "Konfirmasi kehadiran",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M2oOJ",
+                      "name": "Mobile isian Konfirmasi kehadiran",
+                      "width": "fill_container",
+                      "height": 42,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 7,
+                      "stroke": "#D6D8D0",
+                      "strokeWidth": 1,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "alignItems": "center"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lvtgF",
+                      "name": "Mobile label Ucapan & doa",
+                      "fill": "#47565B",
+                      "content": "Ucapan & doa",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X5l06C",
+                      "name": "Mobile isian Ucapan & doa",
+                      "width": "fill_container",
+                      "height": 42,
+                      "fill": "#F7F5EF",
+                      "cornerRadius": 7,
+                      "stroke": "#D6D8D0",
+                      "strokeWidth": 1,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "alignItems": "center"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "V9GU5Y",
+              "name": "Mobile Tanda Kasih",
+              "width": "fill_container",
+              "height": 420,
+              "fill": "#F6F0E7",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xZ6sj",
+                  "name": "Mobile Gift Heading",
+                  "fill": "#344253",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Tanda kasih",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 32,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "AhTXy",
+                  "name": "Mobile Rekening",
+                  "fill": "#39485A",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "BCA  ·  123 456 7890\na.n. Mutia Ayu",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nTG51",
+              "name": "Mobile Penutup",
+              "width": "fill_container",
+              "height": 490,
+              "fill": "#34485C",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j9l2TR",
+                  "name": "Mobile Thank You",
+                  "fill": "#FFF6E8",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Terima kasih telah menjadi bagian dari kisah kami",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Xuvmf",
+                  "name": "Mobile Ending Names",
+                  "fill": "#F0C9D4",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Mutia & Alif",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 42,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vOWLS",
+          "x": 2030,
+          "y": 0,
+          "name": "Motion Study · Undangan Terbang",
+          "width": 1080,
+          "height": 460,
+          "fill": "#F6F0E7",
+          "stroke": "#D7C49C",
+          "strokeWidth": 1,
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 28,
+          "children": [
+            {
+              "type": "text",
+              "id": "Z1kc3",
+              "name": "Judul Motion Study",
+              "fill": "#344253",
+              "content": "Pembuka interaktif · “Surat dari Taman Senja”",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 32,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "U8xa8y",
+              "name": "Deskripsi Motion Study",
+              "fill": "#53606B",
+              "content": "Taman tanpa tulisan. Merpati membawa surat personal; klik Open the Letter untuk membuka portal. Kelinci melompat dan pasangan muncul saat masuk.",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "tVZc9",
+              "name": "Storyboard Gerak",
+              "width": "fill_container",
+              "gap": 14,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lSVVx",
+                  "name": "Tahap 01",
+                  "width": "fill_container",
+                  "height": 210,
+                  "fill": "#DDE6DE",
+                  "cornerRadius": 18,
+                  "stroke": "#C8AF7A",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 9,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nOYPP",
+                      "name": "Nomor Tahap 01",
+                      "fill": "#9A7181",
+                      "content": "01  ✦",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "H0Qly",
+                      "name": "Nama Tahap 01",
+                      "fill": "#344253",
+                      "content": "Muncul",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 26,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "P2eIYu",
+                      "name": "Keterangan Tahap 01",
+                      "fill": "#53606B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Merpati masuk dari sisi kanan; kelopak dan kilau menyusul.",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OJnOZ",
+                  "name": "Tahap 02",
+                  "width": "fill_container",
+                  "height": 210,
+                  "fill": "#F7E8E4",
+                  "cornerRadius": 18,
+                  "stroke": "#C8AF7A",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 9,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FbTeT",
+                      "name": "Nomor Tahap 02",
+                      "fill": "#9A7181",
+                      "content": "02  ✦",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "VxtBm",
+                      "name": "Nama Tahap 02",
+                      "fill": "#344253",
+                      "content": "Mengantar",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 26,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X82Pl",
+                      "name": "Keterangan Tahap 02",
+                      "fill": "#53606B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Merpati melayang mengikuti jalan setapak, sayap mengepak pelan.",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CRM1t",
+                  "name": "Tahap 03",
+                  "width": "fill_container",
+                  "height": 210,
+                  "fill": "#E9EAF1",
+                  "cornerRadius": 18,
+                  "stroke": "#C8AF7A",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 9,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v0o6v",
+                      "name": "Nomor Tahap 03",
+                      "fill": "#9A7181",
+                      "content": "03  ✦",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "V1yJE",
+                      "name": "Nama Tahap 03",
+                      "fill": "#344253",
+                      "content": "Membuka",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 26,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EZC6Z",
+                      "name": "Keterangan Tahap 03",
+                      "fill": "#53606B",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Amplop terbuka dan taman menyambut. Kelinci melompat, pasangan muncul, cerita dimulai.",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "6cf59ccb-5c9b-41c1-9a11-8e785c11188c"
+}
