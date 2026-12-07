@@ -22,7 +22,7 @@ Keep `SUPABASE_SECRET_KEY` and `INVITATION_PEPPER` out of the frontend and Git. 
 
 ## 3. Create guest links
 
-Copy `guests.example.json` to `guests.json` and replace the sample names. Put the same Supabase URL, secret key, and pepper in a local `.env.local` file. Keep that file and guest names private; `.gitignore` excludes them.
+Copy `guests.example.json` to `guests.json` and replace the sample names and phone numbers. Use an Indonesian number such as `081234567890` or `+6281234567890`. Put the same Supabase URL, secret key, and pepper in a local `.env.local` file. Keep that file and guest names private; `.gitignore` excludes them.
 
 Run from the project directory:
 
@@ -30,9 +30,9 @@ Run from the project directory:
 node --env-file=.env.local scripts/create-invitations.mjs
 ```
 
-The script writes `generated-invitations.csv` with each guest name, private link, and PIN. That file is ignored by Git. Share each link and its PIN separately. The link becomes active only after a valid PIN is entered; first successful activation binds it to that browser.
+The script writes `generated-invitations.csv` with each guest name, phone, private link, PIN, prefilled WhatsApp message, and clickable WhatsApp action. That file is ignored by Git. Share each link and its PIN separately. The link becomes active only after a valid PIN is entered; first successful activation binds it to that browser.
 
-To add guests later, add their names to `guests.json` while keeping the existing names there, close `generated-invitations.csv` if it is open in Excel, and run the same command again. The script skips names already in the CSV, inserts only new invitations, and appends their links and PINs to the CSV. Names are matched case-insensitively; if two guests share a name, make each entry distinct (for example, `Ayu (Office)`). The CSV does not refresh automatically; reopen it in Excel after the script finishes.
+To add guests later, add their names and phone numbers to `guests.json` while keeping the existing entries there, close `generated-invitations.csv` if it is open in Excel, and run the same command again. The script skips names already in the CSV, inserts only new invitations, and updates the CSV with WhatsApp actions. Names are matched case-insensitively; if two guests share a name, make each entry distinct (for example, `Ayu (Office)`). The CSV does not refresh automatically; reopen it in Excel after the script finishes.
 
 ## 4. Reset a guest's device
 
