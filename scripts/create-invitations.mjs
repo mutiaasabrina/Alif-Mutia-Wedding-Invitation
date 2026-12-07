@@ -1,5 +1,5 @@
 import { createHmac, randomBytes, randomInt } from 'node:crypto';
-import { access, readFile, writeFile } from 'node:fs/promises';
+import { appendFile, readFile, writeFile } from 'node:fs/promises';
 
 const supabaseUrl = process.env.SUPABASE_URL?.replace(/\/$/, '');
 const secretKey = process.env.SUPABASE_SECRET_KEY;
@@ -17,20 +17,46 @@ function csv(value) {
   return `"${String(value).replaceAll('"', '""')}"`;
 }
 
+function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let field = '';
+  let quoted = false;
+  for (let index = 0; index < text.length; index += 1) {
+    const char = text[index];
+    if (quoted) {
+      if (char === '"' && text[index + 1] === '"') { field += '"'; index += 1; }
+      else if (char === '"') quoted = false;
+      else field += char;
+    } else if (char === '"') quoted = true;
+    else if (char === ',') { row.push(field); field = ''; }
+    else if (char === '\n') { row.push(field.replace(/\r$/, '')); rows.push(row); row = []; field = ''; }
+    else field += char;
+  }
+  if (field || row.length) { row.push(field.replace(/\r$/, '')); rows.push(row); }
+  return rows;
+}
+
 const guests = JSON.parse(await readFile(new URL('../guests.json', import.meta.url), 'utf8'));
 if (!Array.isArray(guests) || guests.length === 0) throw new Error('guests.json must contain a non-empty array of { "name": "..." } entries.');
 const cleanGuests = guests.map((guest) => String(guest?.name || '').trim()).filter(Boolean);
 if (cleanGuests.length !== guests.length) throw new Error('Every guest needs a non-empty name.');
 const outputFile = new URL('../generated-invitations.csv', import.meta.url);
-try {
-  await access(outputFile);
-  throw new Error('generated-invitations.csv already exists. Move or rename it before creating a new batch.');
-} catch (error) {
-  if (error.code !== 'ENOENT') throw error;
+let existingCsv = '';
+try { existingCsv = await readFile(outputFile, 'utf8'); }
+catch (error) { if (error.code !== 'ENOENT') throw error; }
+
+const existingRows = existingCsv ? parseCsv(existingCsv) : [];
+const issuedNames = new Set(existingRows.slice(1).map((row) => String(row[0] || '').trim().toLocaleLowerCase()).filter(Boolean));
+const pendingNames = [];
+for (const name of cleanGuests) {
+  const key = name.toLocaleLowerCase();
+  if (!issuedNames.has(key)) { pendingNames.push(name); issuedNames.add(key); }
 }
+if (pendingNames.length === 0) throw new Error('No new guests found. Add new names to guests.json first.');
 
 const output = [];
-const rows = guests.map(({ name }) => {
+const rows = pendingNames.map((name) => {
   const token = randomBytes(32).toString('base64url');
   const pin = String(randomInt(0, 1_000_000)).padStart(6, '0');
   const url = `${baseUrl}/?invite=${token}`;
@@ -46,6 +72,7 @@ const response = await fetch(`${supabaseUrl}/rest/v1/guest_invitations`, {
 });
 if (!response.ok) throw new Error(`Could not create invitations (${response.status}): ${(await response.text()).slice(0, 500)}`);
 
-const csvText = ['Guest,Private link,Activation PIN', ...output.map((row) => row.map(csv).join(','))].join('\r\n');
-await writeFile(outputFile, `${csvText}\r\n`, { flag: 'wx' });
-console.log(`Created ${output.length} invitation(s). Details saved to generated-invitations.csv. Keep that file private.`);
+const csvRows = output.map((row) => row.map(csv).join(',')).join('\r\n');
+if (existingCsv) await appendFile(outputFile, `${existingCsv.endsWith('\n') ? '' : '\r\n'}${csvRows}\r\n`);
+else await writeFile(outputFile, `Guest,Private link,Activation PIN\r\n${csvRows}\r\n`, { flag: 'wx' });
+console.log(`Created ${output.length} new invitation(s). Added them to generated-invitations.csv. Keep that file private.`);

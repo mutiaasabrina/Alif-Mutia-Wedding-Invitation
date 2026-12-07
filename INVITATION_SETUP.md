@@ -32,6 +32,8 @@ node --env-file=.env.local scripts/create-invitations.mjs
 
 The script writes `generated-invitations.csv` with each guest name, private link, and PIN. That file is ignored by Git. Share each link and its PIN separately. The link becomes active only after a valid PIN is entered; first successful activation binds it to that browser.
 
+To add guests later, add their names to `guests.json` while keeping the existing names there, close `generated-invitations.csv` if it is open in Excel, and run the same command again. The script skips names already in the CSV, inserts only new invitations, and appends their links and PINs to the CSV. Names are matched case-insensitively; if two guests share a name, make each entry distinct (for example, `Ayu (Office)`). The CSV does not refresh automatically; reopen it in Excel after the script finishes.
+
 ## 4. Reset a guest's device
 
 If a guest changes device or activated the wrong browser, run:
