@@ -32,7 +32,13 @@ node --env-file=.env.local scripts/create-invitations.mjs
 
 The script writes `generated-invitations.csv` with each guest name, phone, private link, PIN, prefilled WhatsApp message, and clickable WhatsApp action. That file is ignored by Git. Share each link and its PIN separately. The link becomes active only after a valid PIN is entered; first successful activation binds it to that browser.
 
-To add guests later, add their names and phone numbers to `guests.json` while keeping the existing entries there, close `generated-invitations.csv` if it is open in Excel, and run the same command again. The script skips names already in the CSV, inserts only new invitations, and updates the CSV with WhatsApp actions. Names are matched case-insensitively; if two guests share a name, make each entry distinct (for example, `Ayu (Office)`). The CSV does not refresh automatically; reopen it in Excel after the script finishes.
+To add guests later, add their names and phone numbers to `guests.json` while keeping the existing entries there. For automatic updates while editing, start the watcher from this project folder and leave its terminal open:
+
+```powershell
+npm run guests:watch
+```
+
+Each time you save `guests.json`, it creates invitations for new names and updates the CSV with WhatsApp actions. Names are matched case-insensitively; if two guests share a name, make each entry distinct (for example, `Ayu (Office)`). Keep `generated-invitations.csv` closed in Excel while it is updating. Press `Ctrl+C` to stop the watcher. You can still run `node --env-file=.env.local scripts/create-invitations.mjs` for a one-time update.
 
 ## 4. Reset a guest's device
 
